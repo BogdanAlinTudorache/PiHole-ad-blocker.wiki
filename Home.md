@@ -22,7 +22,7 @@ This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocke
 
 **[5. Install PiHole]()**
 
-**[Configure PiZero as DNS]()**
+**[6. Configure PiZero as DNS]()**
 
 **[7. Configure PiHole]()**
 

@@ -1,0 +1,33 @@
+Welcome to the PiHole-ad-blocker wiki!
+
+***
+#         PiHole ![image](https://user-images.githubusercontent.com/49557352/167029755-7017d25e-1860-451d-b033-75c5f1377bbb.png)
+
+***
+
+***
+This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocker to work as a DNS on your home network.
+***
+
+## Chapters
+***
+
+**[1. What is PiHole?]()**
+
+**[2. Acquire or reuse hardware ]()**
+
+**[3. Flash SD card - configure OS ]()**
+
+**[4. Install OS ]()**
+
+**[5. Install PiHole]()**
+
+**[Configure PiZero as DNS]()**
+
+**[7. Configure PiHole]()**
+
+
+
+
+
+

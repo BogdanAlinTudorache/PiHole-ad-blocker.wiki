@@ -18,7 +18,7 @@ This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocke
 
 **[3. Flash SD card - configure OS ]()**
 
-**[4. Install OS ]()**
+**[4. Install OS - first boot ]()**
 
 **[5. Install PiHole]()**
 

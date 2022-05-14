@@ -16,7 +16,7 @@ This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocke
 
 **[2. Acquire or reuse hardware ](https://github.com/BogdanAlinTudorache/PiHole-ad-blocker/wiki/2.-Acquire-or-reuse-hardware)**
 
-**[3. Flash SD card - configure OS ]()**
+**[3. Flash SD card - configure OS ](https://github.com/BogdanAlinTudorache/PiHole-ad-blocker/wiki/3.-Flash-SD-card---configure-OS)**
 
 **[4. Install OS - first boot ]()**
 

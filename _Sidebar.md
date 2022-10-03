@@ -15,7 +15,6 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 ### 🐣  [BT Twitter](https://twitter.com/b_tudorache)
 
 ### 🐣🤖  [BN Twitter](https://twitter.com/berrynewsorg)
--->
 
 # Contact: 
 
@@ -24,6 +23,15 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 ### 💼  [ BT LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
 ### 📩 [Bogdan Tudorache](mailto:tudorache.a.bogdan@gmail.com?subject=[PiHole%20Tutorial]%20Question%20is)
+-->
 
+
+# Contact: 
+
+### 🔗🌳 [All-in-One](https://linktr.ee/berrynewsorg)
+
+### 💼  [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
+
+### 📩 [E-mail](mailto:tudorache.a.bogdan@gmail.com?subject=[PiHole%20Tutorial]%20Question%20is)
 
 

@@ -26,7 +26,7 @@ This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocke
 
 **[7. Configure PiHole]()**
 
-**[8. Recursive DNS Server]**
+**[8. Recursive DNS Server]()**
 
 
 

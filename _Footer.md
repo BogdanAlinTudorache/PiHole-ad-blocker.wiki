@@ -21,7 +21,7 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 ### 🔗🌳 [All-in-One](https://linktr.ee/berrynewsorg)
 
-### 💼  [ BT LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
+### 💼  [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
-### 📩 [Bogdan Tudorache](mailto:tudorache.a.bogdan@gmail.com?subject=[PiHole%20Tutorial]%20Question%20is)
+### 📩 [E-mail](mailto:tudorache.a.bogdan@gmail.com?subject=[PiHole%20Tutorial]%20Question%20is)
 

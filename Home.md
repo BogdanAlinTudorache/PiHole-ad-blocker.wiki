@@ -20,7 +20,7 @@ This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocke
 
 **[4. Install OS - first boot ](https://github.com/BogdanAlinTudorache/PiHole-ad-blocker/wiki/4.-Install-OS---first-boot)**
 
-**[5. Install PiHole]()**
+**[5. Install PiHole](https://github.com/BogdanAlinTudorache/PiHole-ad-blocker/wiki/5.-Install-PiHole)**
 
 **[6. Configure PiZero as DNS]()**
 

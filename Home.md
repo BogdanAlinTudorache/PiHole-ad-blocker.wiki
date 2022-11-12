@@ -1,4 +1,4 @@
-Welcome to the PiHole-ad-blocker wiki!
+# Welcome to the PiHole-ad-blocker wiki!
 
 ***
 # PiHole 

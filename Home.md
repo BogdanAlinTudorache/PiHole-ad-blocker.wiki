@@ -22,11 +22,9 @@ This is a tutorial from hardware-to-software on how to set up a PiHole ad-blocke
 
 **[5. Install PiHole](https://github.com/BogdanAlinTudorache/PiHole-ad-blocker/wiki/5.-Install-PiHole)**
 
-**[6. Configure PiZero as DNS]()**
+**[6. Configure PiHole as DNS](https://github.com/BogdanAlinTudorache/PiHole-ad-blocker/wiki/6.-Configure-PiHole)**
 
-**[7. Configure PiHole]()**
-
-**[8. Recursive DNS Server]()**
+**[7. Recursive DNS Server]()**
 
 
 

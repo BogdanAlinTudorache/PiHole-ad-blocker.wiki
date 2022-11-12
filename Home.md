@@ -1,7 +1,8 @@
 Welcome to the PiHole-ad-blocker wiki!
 
 ***
-#         PiHole ![image](https://user-images.githubusercontent.com/49557352/167029755-7017d25e-1860-451d-b033-75c5f1377bbb.png)
+# PiHole 
+![image](https://user-images.githubusercontent.com/49557352/167029755-7017d25e-1860-451d-b033-75c5f1377bbb.png)
 
 ***
 
